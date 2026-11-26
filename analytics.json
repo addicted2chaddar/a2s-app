@@ -5423,6 +5423,13 @@
       "utm_medium": "social",
       "utm_campaign": "none",
       "ts": 1794179809224
+    },
+    {
+      "type": "pageview",
+      "utm_source": "direct",
+      "utm_medium": "none",
+      "utm_campaign": "none",
+      "ts": 1795663009960
     }
   ]
 }
