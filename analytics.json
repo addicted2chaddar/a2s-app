@@ -5444,6 +5444,13 @@
       "utm_medium": "none",
       "utm_campaign": "none",
       "ts": 1796026658165
+    },
+    {
+      "type": "pageview",
+      "utm_source": "threads",
+      "utm_medium": "social",
+      "utm_campaign": "none",
+      "ts": 1797087282777
     }
   ]
 }
