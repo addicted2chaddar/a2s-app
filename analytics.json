@@ -5480,6 +5480,14 @@
       "utm_campaign": "none",
       "ts": 1798178270116,
       "tier": "starter"
+    },
+    {
+      "type": "tier_view",
+      "utm_source": "direct",
+      "utm_medium": "none",
+      "utm_campaign": "none",
+      "ts": 1798178270116,
+      "tier": "allaccess"
     }
   ]
 }
