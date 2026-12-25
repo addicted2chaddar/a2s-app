@@ -5458,6 +5458,13 @@
       "utm_medium": "none",
       "utm_campaign": "none",
       "ts": 1798178254200
+    },
+    {
+      "type": "pageview",
+      "utm_source": "direct",
+      "utm_medium": "none",
+      "utm_campaign": "none",
+      "ts": 1798178254172
     }
   ]
 }
